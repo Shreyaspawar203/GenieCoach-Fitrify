@@ -1,0 +1,18 @@
+{
+  "name": "fitgenie-backend",
+  "version": "1.0.0",
+  "description": "Fitness coach backend with OpenAI + Vercel",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node index.js",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^5.20.0"
+  }
+}
